@@ -6,10 +6,10 @@ import type { ResearchItem } from "@/types/portfolio";
 export const labNotes: ResearchItem[] = [
   {
     id: "hateshield", identifier: "LN.01",
-    title: "HateShield: Hate Speech Detection for Urdu",
+    title: "Tameez: Hate Speech Detection for Urdu",
     type: "Current Study", status: "Building",
-    shortDescription: "How should hate speech be annotated and detected when a language is written in two scripts and code-switched? Building a corpus in native Urdu and Roman Urdu, writing an annotation guideline from scratch, and designing a multi-task detector around hate type, target, severity and stance toward quoted hate.",
-    topics: ["Urdu and Roman Urdu", "Code-switching", "Corpus construction", "Annotation and agreement", "Counter-speech and stance"],
+    shortDescription: "How should hate speech be annotated and detected when a language is written in two scripts and code-switched? Building a corpus in Perso-Arabic and Roman Urdu, writing an annotation guideline from scratch, and designing a multi-task detector around hate type, target, severity and stance toward quoted hate.",
+    topics: ["Perso-Arabic and Roman Urdu", "Code-switching", "Corpus construction", "Annotation and agreement", "Counter-speech and stance"],
   },
   {
     id: "zero-shot-moderation", identifier: "LN.02",
