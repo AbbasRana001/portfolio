@@ -2,6 +2,19 @@ import type { Experience } from "@/types/portfolio";
 
 export const experiences: Experience[] = [
   {
+    id: "10pearls-pakistan-data-science-intern",
+    role: "Data Science Intern",
+    organization: "10Pearls Pakistan",
+    workArrangement: "Part-time, Remote",
+    period: "Nov 2026 — Present",
+    descriptionBullets: [
+      "●	Built an automated hourly ingestion and causal feature pipeline (Open-Meteo, OpenWeather, Hopsworks) over two years of multi-metric weather and air-quality time-series data.",
+      "●  Benchmarked Prophet, Random Forest, and PyTorch multi-output LSTM 24-hour forecasting models with SHAP, cutting 24-hour AQI RMSE by 21.6% over a persistence baseline.",
+      "●  Engineered a 4-node LangGraph reasoning layer with PSI/RMSE drift-triggered retraining via GitHub Actions, LLM fallbacks, and a deployed Streamlit forecasting dashboard.",
+    ],
+    visible: true,
+  },
+  {
     id: "digisync-ai-machine-learning-intern",
     role: "AI & ML Engineering Intern",
     organization: "DigiSync Technologies",
